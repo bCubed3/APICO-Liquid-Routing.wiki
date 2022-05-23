@@ -1,0 +1,3 @@
+The Extractor is a machine that siphons liquids that match its filter from surrounding machines in a 64px radius at a rate of 50bL/s. It can then insert this fluid into a canister placed in the left slot. A canister placed in the right slot changes the filter to whatever is in the canister.
+
+Note that if an extractor siphons all of the fluid out of a barrel, it will not reset the tank_type of the barrel. This lets it play nicer with automation such as the inserter.
