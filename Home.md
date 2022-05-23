@@ -1,7 +1,7 @@
 Welcome to the APICO-Liquid-Routing wiki!
 
 ### Machines:
-Extractor
+[[Extractor|extractor]]
 
 Inserter
 
