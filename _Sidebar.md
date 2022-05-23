@@ -1,5 +1,6 @@
 ### Machines
-Extractor
+[[Extractor|Extractor]]
+
 Inserter
 ### Items
 Entangled Canister
